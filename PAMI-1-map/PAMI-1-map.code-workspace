@@ -1,6 +1,0 @@
-{
-  // Double-click this file to open the project in Visual Studio Code
-  "folders": [{ "path": "." }],
-  "settings": { "editor.wordWrap": "on" },
-  "extensions": { "recommendations": ["ritwickdey.LiveServer"] }
-}
